@@ -1,12 +1,4 @@
 #!/usr/bin/env python3
-"""Winter night, drawn in coloured ASCII pixel art.
-
-The scene develops piece by piece -- sky and stars, moon, snowy hills, the ice
-rink, then the Christmas tree growing from the ground up -- before two skaters
-glide in hand in hand while the stars twinkle and snow falls.
-
-Close the window or press Esc to quit.  Needs: pip install pygame numpy
-"""
 import math
 
 import numpy as np
